@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+car1-tracked.mp4
+car1-recovered.mp4
